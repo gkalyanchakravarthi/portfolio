@@ -1,0 +1,381 @@
+G. Kalyan Chakravarthi
+Assistant Professor | Ph.D. Thesis Submitted
+chakrigogula@gmail.com|
+
++91 8019794766 |
+
+Visakhapatnam, Andhra Pradesh
+
+🔗 LinkedIn | 🎓 Google Scholar | 📚 Scopus Author Profile | 🆔 ORCID |👨💻 Web of Science Researcher Profile
+
+PROFESSIONAL SUMMARY
+Assistant Professor with over 14 years of teaching, research, and academic administration
+experience in Computer Science and Engineering. Submitted Ph.D. thesis titled "Modeling
+Complementary Product Recommendations in E-Commerce using Learning based
+Textual and Visual Representations" at GIET University, Gunupur, Odisha, with research
+focused on recommendation systems using textual and visual representations.
+Research interests include Artificial Intelligence, Machine Learning, Deep Learning,
+Computer Vision, Recommendation Systems, Natural Language Processing, and Cloud
+Computing. Published 17+ research papers in Scopus-indexed, Web of Science, IEEE,
+Springer, and Wiley journals and conferences, and holds three published Indian patents.
+Experienced in curriculum development, Outcome-Based Education (OBE), NBA and NAAC
+accreditation activities, and mentoring undergraduate and postgraduate students.
+
+Academic & Professional Highlights
+
+
+Teaching Experience: Over 14 years of teaching, mentoring, and academic
+administration in Computer Science & Engineering.
+
+
+
+Doctoral Research: Ph.D. thesis submitted in Computer Science & Engineering at GIET
+University, Gunupur, Odisha.
+
+
+
+Publications: Published 17+ research papers in Scopus, Web of Science, IEEE, Springer,
+Wiley, and other peer-reviewed journals and conferences.
+
+
+
+Patents: Holder of 3 published Indian patents in Artificial Intelligence and intelligent
+computing.
+
+
+
+Research Impact: 110 Google Scholar citations, h-index: 4, and i10-index: 2.
+
+
+
+Project Guidance: Supervised 25 B.Tech. and 5 M. Tech. projects.
+
+
+
+Academic Service: Active contributor to NBA & NAAC accreditation, curriculum
+development, and Outcome-Based Education (OBE).
+
+
+
+Research Expertise: Artificial Intelligence, Machine Learning, Deep Learning, Computer
+Vision, Recommendation Systems, Natural Language Processing, and Cloud Computing.
+
+EDUCATION
+Ph.D. in Computer Science & Engineering (Thesis Submitted)
+GIET University, Gunupur, Odisha
+
+
+
+Status: Thesis Submitted (2026)
+Doctoral Thesis: Modeling Complementary Product Recommendations in E-Commerce
+using Learning based Textual and Visual Representations
+
+Master of Technology in Computer Science & Technology
+Andhra University, Visakhapatnam
+
+
+
+Year of Completion: 2012
+CGPA: 8.04/10 (Distinction)
+
+Bachelor of Technology in Computer Science & Engineering
+Jawaharlal Nehru Technological University (JNTU), Kakinada
+
+
+
+Year of Completion: 2010
+Grade: First Class (67.33%)
+
+Intermediate (Higher Secondary)
+Sri Chaitanya Co-operative Junior College
+
+
+
+Year of Completion: 2006
+Grade: First Class (79.20%)
+
+Secondary School Certificate (SSC)
+Kotak Salesian School
+
+
+
+Year of Completion: 2004
+Grade: First Class (87.33%)
+
+ACADEMIC EXPERIENCE
+Assistant Professor
+Department of Computer Science and Engineering, Engineering & Technology Program, Gayatri
+Vidya Parishad College for Degree & P.G. Courses (Autonomous), Visakhapatnam.
+Duration: November 2016 – Present
+Key Roles & Contributions
+
+
+
+
+
+
+
+
+
+Deliver undergraduate and postgraduate courses in Computer Science & Engineering, covering
+both core and emerging areas of the curriculum.
+Supervise B.Tech. and M.Tech. student projects, providing academic and research mentorship.
+Contribute to curriculum development, course planning, and the implementation of OutcomeBased Education (OBE) practices.
+Participate in NBA and NAAC accreditation activities, supporting quality assurance and
+continuous academic improvement.
+Conduct research in Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision,
+Recommendation Systems, and Natural Language Processing, resulting in publications in reputed
+journals and Indian patents.
+Mentor students in technical learning, research, innovation, and career development.
+Support departmental academic initiatives, student development activities, and institutional
+quality enhancement.
+
+Assistant Professor
+Department of Computer Science and Engineering, Sanketika Vidya Parishad Engineering
+College, Visakhapatnam.
+Duration: December 2012 – November 2016
+Key Roles & Contributions
+
+
+
+
+
+
+Delivered undergraduate courses in Computer Science & Engineering with emphasis on
+conceptual understanding and practical learning.
+Guided undergraduate student projects and laboratory sessions.
+Assisted in curriculum delivery, student mentoring, and departmental academic activities.
+Participated in academic planning and institutional administrative activities.
+Contributed to creating an effective teaching and learning environment through student
+engagement and academic support.
+
+RESEARCH & INNOVATION
+Doctoral Research Publications
+
+
+
+
+
+
+
+A Lightweight CCA-Based Framework for Complementary Product Recommendation Using
+Textual Embeddings, Engineering, Technology & Applied Science Research (ETASR),
+Scopus Q2, 2026.
+VisCom-Res: An Efficient Visual Complementary E-Commerce Product Recommendation
+Using Attention-Enhanced Lightweight Architecture, Internet Technology Letters
+(Wiley), 2026.
+Leveraging YOLO Models for Enhanced Object Detection and Recognition in E-Commerce
+IEEE Xplore, 2025.
+A Comprehensive Analysis of Machine Learning and Deep Learning Based Product
+Recommendation System in Cognitive Computing and Cyber Physical Systems in LNICST
+597 Springer Series, 2024.
+
+Other Scholarly Publications
+
+
+
+
+
+
+
+
+
+
+
+COMMANDIQ: Intelligent NLP-Based Linux Command Assistant, Journal of Engineering and
+Technology for Industrial Applications, (Scopus), 2026.
+A Hybrid Cross-Modal Deep Learning and Clip-Based Framework for Personalized Fashion
+Product Recommendations, Journal of Engineering and Technology for Industrial
+Applications, (Scopus), 2026.
+Domain-Adaptive Zero-Shot Image Classification via Clip and Large Language Models,
+Journal of Engineering and Technology for Industrial Applications, (Scopus), 2026.
+Real Time Facial Mood Based Music, Food, Movies (MFM) Recommendation System Using
+CNN in International Conference on Recent Research in Computational Sciences &
+Engineering (ICRRCE - 2025), 2025.
+Real Time Multi-Scale Facial Mask Detection and Classification Using Deep Transfer
+Learning Technique, International Journal of Advanced Trends in Computer Science and
+Engineering, SCOPUS, 2020.
+An Approach for Obstacle Detection System for Vehicle Using IoT, International Journal
+of Research in Advent Technology (IJRAT), 2019.
+An Embedded System Design for Guiding Visually Impaired Personal, IEEE-2019
+International Conference on Recent Advances in Energy-efficient Computing and
+Communication (ICRAECC-2019).
+*Additional publications are available through my Google Scholar and Scopus profiles.
+
+Published Patents
+
+
+
+
+
+Real Time Emotion-Driven Game Recommendation System using Hybrid Collaborative
+Filtering and Computer Vision– Published Indian Patent, Application No.:
+202641032506A, 2026.
+Enhancing Urban Mobility and Emergency Response through Smart Traffic Signal
+Control– Published Indian Patent, Application No.: 202641016725A, 2026.
+Machine Learning with Data Frame for Classification of Spam Comments from
+YouTube– Published Indian Patent, Application No.: 202441102050A, 2025.
+
+TEACHING EXPERTISE
+Programming & Software Development
+
+
+
+
+Problem solving using C, C++ & Python
+Object-Oriented Software Engineering
+Web Technologies
+
+Core Computer Science
+
+
+
+
+
+
+Data Structures
+Computer Organization
+Compiler Design
+Formal Languages & Automata Theory
+Mathematical Foundations for Computer Science
+
+Artificial Intelligence & Emerging Technologies
+
+
+
+
+
+
+
+Artificial Intelligence
+Machine Learning
+Deep Learning
+Recommender Systems (M.Tech.)
+Soft Computing (M.Tech.)
+Internet of Things (IoT)
+
+ACADEMIC & ADMINISTRATIVE RESPONSIBILITIES
+
+
+
+
+
+
+
+
+
+
+
+Department M.Tech. Coordinator
+Department Project Coordinator
+Training & Placement Coordinator
+Examination Cell In-charge
+Department Time Table Coordinator
+Board of Studies (BoS) - Member
+NBA Criterion Coordinator
+NAAC Criterion Coordinator
+ACM Student Chapter – Faculty Coordinator
+CSI Student Chapter – Faculty Coordinator
+
+HONORS & RECOGNITIONS
+
+
+
+
+
+
+
+
+
+Best Faculty Award (2023) – Received the Best Faculty Award for Administrative
+Excellence on the occasion of Teachers' Day at Gayatri Vidya Parishad College for Degree
+& P.G. Courses (Autonomous).
+WIPRO Certified Faculty – Qualified as a WIPRO Certified Faculty under the WIPRO
+Talent Next Program (WIPRO PRP).
+Indian Innovation Challenge Design Contest (2019) – Received a Mentor Appreciation
+Certificate from the Department of Science & Technology (DST), Texas Instruments, and
+IIM Bangalore.
+Indian Innovation Challenge Design Contest (2018) – Received an Appreciation Certificate
+from the Department of Science & Technology (DST), Texas Instruments, and IIM
+Bangalore.
+NPTEL Mentor Appreciation (2017) – Received a Certificate of Appreciation from NPTEL
+for mentoring the "Introduction to Programming in C" course.
+
+PROFESSIONAL CERTIFICATIONS
+
+
+Post Graduate Program (PGP) in Cloud Computing & DevOps – Electronics & ICT
+Academy, Indian Institute of Technology (IIT) Roorkee (2025).
+
+PROFESSIONAL DEVELOPMENT
+Artificial Intelligence & Machine Learning
+
+
+
+
+
+
+ATAL FDP: AI & ML Applications in Next-Generation Wireless Communications (5G &
+6G) (2025)
+ATAL FDP: Quantum Computing with Artificial Intelligence: Convergence and
+Applications (2025)
+ATAL FDP: The Revolution of Large Language Models (LLMs) in Artificial Intelligence
+(2024)
+FDP: Next-Gen AI: Machine Learning, Natural Language Processing and Applications
+(2024)
+FDP: Machine Learning using Python (2024)
+
+Data Science, Cloud & Emerging Technologies
+
+
+
+
+
+
+PDP: Data Science Mastery (2024)
+FDP: Mathematical Modeling for Data Science (2023)
+Workshop: Quantum Computing and Security (2024)
+FDP: Agile Methodologies and DevOps (2024)
+ATAL FDP: Blockchain Technologies (2020)
+
+Teaching & Academic Excellence
+
+
+
+
+
+UGC Refresher Course: Artificial Intelligence – A Grade (2022)
+FDP: Outcome-Based Teaching, Learning and Assessment Strategies to Enhance
+Engineering Education (2019)
+FDP: Pedagogical Training on Outcome-Based Education
+FDP: Viksit Bharat 2047 – Role of Engineering Faculty (2024)
+
+Research & Technical Training
+
+
+
+
+
+
+
+Workshop: Introduction to Research Methodologies (IIT Bombay)
+Workshop: Computer Programming (IIT Bombay)
+Workshop: Computer Networking (IIT Bombay)
+Workshop: Internet of Things (IoT) Applications (2018)
+FDP: Introduction to Cloud Computing (2019)
+FDP: Hadoop (Hortonworks) (2018)
+
+PERSONAL DETAILS
+
+
+
+
+
+
+Date of Birth: 05 July 1988
+Gender: Male
+Nationality: Indian
+Marital Status: Married
+Languages Known: English, Telugu, and Hindi (Working Knowledge)
+
+
