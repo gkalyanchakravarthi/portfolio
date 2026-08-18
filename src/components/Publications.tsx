@@ -61,7 +61,25 @@ export const Publications: React.FC = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-700 hover:text-brand-600 hover:border-brand-300 shadow-sm transition-all"
             >
-              🆔 ORCID
+              🆔 ORCID Profile
+              <ExternalLink className="w-3 h-3" />
+            </a>
+            <a
+              href={PERSONAL_INFO.socials.webOfScience}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-700 hover:text-brand-600 hover:border-brand-300 shadow-sm transition-all"
+            >
+              🔬 Web of Science Profile
+              <ExternalLink className="w-3 h-3" />
+            </a>
+            <a
+              href={PERSONAL_INFO.socials.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-white border border-slate-200 text-xs font-bold text-slate-700 hover:text-brand-600 hover:border-brand-300 shadow-sm transition-all"
+            >
+              💼 LinkedIn
               <ExternalLink className="w-3 h-3" />
             </a>
           </div>

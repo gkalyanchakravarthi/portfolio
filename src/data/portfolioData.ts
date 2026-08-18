@@ -79,11 +79,11 @@ export const PERSONAL_INFO = {
     { label: "Guided Projects", value: "30+", sub: "25 B.Tech & 5 M.Tech" },
   ],
   socials: {
-    linkedin: "https://linkedin.com",
-    googleScholar: "https://scholar.google.com",
-    scopus: "https://scopus.com",
-    orcid: "https://orcid.org",
-    webOfScience: "https://webofscience.com"
+    linkedin: "https://www.linkedin.com/in/gkalyanchakravarthi",
+    googleScholar: "https://scholar.google.com/citations?user=M4oFSQ8AAAAJ&hl=en&oi=ao",
+    scopus: "https://www.scopus.com/pages/authors/57215420721",
+    orcid: "https://orcid.org/0000-0001-8545-3444",
+    webOfScience: "https://www.webofscience.com/wos/author/record/HZL-9458-2023"
   }
 };
 

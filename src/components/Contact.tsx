@@ -101,16 +101,16 @@ export const Contact: React.FC = () => {
                   Academic Profiles & Citations
                 </span>
 
-                <div className="grid grid-cols-2 gap-2.5">
+                <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-2 gap-2.5">
                   <a
                     href={PERSONAL_INFO.socials.googleScholar}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50 hover:bg-brand-50 text-slate-700 hover:text-brand-700 border border-slate-200 text-xs font-bold transition-all"
                   >
-                    <GraduationCap className="w-4 h-4 text-brand-600" />
+                    <GraduationCap className="w-4 h-4 text-brand-600 shrink-0" />
                     <span>Google Scholar</span>
-                    <ExternalLink className="w-3 h-3 ml-auto text-slate-400" />
+                    <ExternalLink className="w-3 h-3 ml-auto text-slate-400 shrink-0" />
                   </a>
 
                   <a
@@ -119,9 +119,9 @@ export const Contact: React.FC = () => {
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50 hover:bg-brand-50 text-slate-700 hover:text-brand-700 border border-slate-200 text-xs font-bold transition-all"
                   >
-                    <Globe className="w-4 h-4 text-brand-600" />
+                    <Globe className="w-4 h-4 text-brand-600 shrink-0" />
                     <span>Scopus Author</span>
-                    <ExternalLink className="w-3 h-3 ml-auto text-slate-400" />
+                    <ExternalLink className="w-3 h-3 ml-auto text-slate-400 shrink-0" />
                   </a>
 
                   <a
@@ -130,20 +130,31 @@ export const Contact: React.FC = () => {
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50 hover:bg-brand-50 text-slate-700 hover:text-brand-700 border border-slate-200 text-xs font-bold transition-all"
                   >
-                    <Globe className="w-4 h-4 text-emerald-600" />
+                    <Globe className="w-4 h-4 text-emerald-600 shrink-0" />
                     <span>ORCID Profile</span>
-                    <ExternalLink className="w-3 h-3 ml-auto text-slate-400" />
+                    <ExternalLink className="w-3 h-3 ml-auto text-slate-400 shrink-0" />
+                  </a>
+
+                  <a
+                    href={PERSONAL_INFO.socials.webOfScience}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50 hover:bg-brand-50 text-slate-700 hover:text-brand-700 border border-slate-200 text-xs font-bold transition-all"
+                  >
+                    <Globe className="w-4 h-4 text-amber-600 shrink-0" />
+                    <span>Web of Science</span>
+                    <ExternalLink className="w-3 h-3 ml-auto text-slate-400 shrink-0" />
                   </a>
 
                   <a
                     href={PERSONAL_INFO.socials.linkedin}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50 hover:bg-brand-50 text-slate-700 hover:text-brand-700 border border-slate-200 text-xs font-bold transition-all"
+                    className="flex items-center gap-2 p-2.5 rounded-xl bg-slate-50 hover:bg-brand-50 text-slate-700 hover:text-brand-700 border border-slate-200 text-xs font-bold transition-all col-span-2 sm:col-span-1 lg:col-span-2"
                   >
-                    <Globe className="w-4 h-4 text-blue-600" />
+                    <Globe className="w-4 h-4 text-blue-600 shrink-0" />
                     <span>LinkedIn</span>
-                    <ExternalLink className="w-3 h-3 ml-auto text-slate-400" />
+                    <ExternalLink className="w-3 h-3 ml-auto text-slate-400 shrink-0" />
                   </a>
                 </div>
               </div>
